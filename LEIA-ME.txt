@@ -1,0 +1,20 @@
+MAX PLAY 2.0 — ATUALIZAÇÃO DO SEU SITE GITHUB PAGES
+
+PARA ATUALIZAR:
+1. Abra o ZIP e extraia os 4 arquivos.
+2. Entre no GitHub e abra o repositório Filme-Max (o endereço mostrado no seu print).
+3. Toque em Add file > Upload files.
+4. Envie index.html, manifest.webmanifest, sw.js e icon.svg.
+5. Se perguntar se deseja substituir arquivos existentes, confirme (Commit changes).
+6. Aguarde o GitHub Pages atualizar e recarregue o site.
+
+O QUE TEM:
+- Catálogo online de filmes e séries com capas e dados reais de metadados.
+- Busca, favoritos salvos no aparelho e detalhes.
+- Links para consultar onde assistir no Brasil (quando houver disponibilidade).
+- Instalação como app/PWA e cache básico da interface.
+
+IMPORTANTE:
+- O catálogo usa a API pública comunitária StreamX (sem chave). Ela pode ficar indisponível ou mudar.
+- O MAX PLAY não hospeda nem reproduz filmes; os links externos indicam serviços/provedores.
+- Para atualizar o site existente, substitua os arquivos na raiz do repositório.
